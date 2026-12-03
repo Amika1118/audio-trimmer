@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✂️ Audio Trimmer
+# ✂️ Cloven
 
 ### Precise audio editing, right in your browser.
 
@@ -18,7 +18,7 @@ Trim, preview, and export audio without uploading your files or relying on an au
 
 ## Overview
 
-**Audio Trimmer** is a lightweight, client-side audio editor for cutting and exporting audio directly in a web browser. Load a file, make a selection on the interactive waveform, preview the result, and export the selected segment as a WAV or MP3 file.
+**Cloven** is a lightweight, client-side audio editor for cutting and exporting audio directly in a web browser. Load a file, make a selection on the interactive waveform, preview the result, and export the selected segment as a WAV or MP3 file.
 
 Audio decoding, playback, trimming, and export are handled locally with browser APIs and JavaScript. **Your audio is not uploaded to an application backend.**
 
@@ -160,7 +160,7 @@ Open the local address printed by the command.
 
 ## Deployment
 
-Audio Trimmer is a static website. **There is no build command**: deploy the project files as they are, with the application files in the published directory.
+Cloven is a static website. **There is no build command**: deploy the project files as they are, with the application files in the published directory.
 
 | Hosting platform | Deployment approach |
 |---|---|
@@ -173,7 +173,7 @@ The `_headers` file is optional and only applies on hosting platforms that suppo
 
 ## Privacy and Processing
 
-Audio Trimmer is designed to keep audio processing in the browser:
+Cloven is designed to keep audio processing in the browser:
 
 - Audio files are decoded and processed locally using browser APIs.
 - The application does not need an audio-processing server or an application database.

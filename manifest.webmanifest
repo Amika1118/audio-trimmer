@@ -1,6 +1,6 @@
 {
-  "name": "Audio Trimmer",
-  "short_name": "Trimmer",
+  "name": "Cloven",
+  "short_name": "Cloven",
   "description": "Trim audio and video soundtracks in your browser. No uploads, no server.",
   "start_url": "./",
   "scope": "./",
