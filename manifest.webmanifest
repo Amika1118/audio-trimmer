@@ -1,6 +1,6 @@
 {
-  "name": "Sonivex",
-  "short_name": "Sonivex",
+  "name": "Secantwave",
+  "short_name": "Secantwave",
   "description": "Trim audio and video soundtracks in your browser. No uploads, no server.",
   "start_url": "./",
   "scope": "./",
