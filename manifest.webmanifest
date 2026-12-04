@@ -1,6 +1,6 @@
 {
-  "name": "Cloven",
-  "short_name": "Cloven",
+  "name": "Sonivex",
+  "short_name": "Sonivex",
   "description": "Trim audio and video soundtracks in your browser. No uploads, no server.",
   "start_url": "./",
   "scope": "./",
